@@ -1,0 +1,94 @@
+name: smartdoc_ai
+description: SmartDoc AI - Multi-Modal Document Intelligence Agent with Urdu Support for Pakistani businesses.
+publish_to: 'none'
+version: 1.0.0+1
+
+environment:
+  sdk: '>=3.2.0 <4.0.0'
+  flutter: ">=3.16.0"
+
+dependencies:
+  flutter:
+    sdk: flutter
+  flutter_localizations:
+    sdk: flutter
+
+  # State management
+  provider: ^6.1.2
+
+  # Gemini AI
+  google_generative_ai: ^0.4.7   # ← Updated to latest
+
+  # File picking
+  file_picker: ^8.1.2
+
+  # PDF handling
+  syncfusion_flutter_pdf: ^33.2.6   # ← Much newer version
+
+  # Excel
+  excel: ^4.0.2
+
+  # PDF Export
+  pdf: ^3.11.1
+  printing: ^5.13.0
+
+  # Storage
+  shared_preferences: ^2.3.0
+  path_provider: ^2.1.4
+  path: ^1.9.0
+
+  # UI
+  google_fonts: ^6.2.1
+  flutter_animate: ^4.5.0
+  flutter_markdown: ^0.7.4     # ← Updated
+  flutter_tts: ^4.2.1
+  fl_chart: ^0.69.0
+  speech_to_text: ^7.4.0
+
+  # Camera & Image Picking
+  image_picker: ^1.1.2
+  image: ^4.3.0
+
+  # Biometric security
+  local_auth: ^2.3.0
+
+  # Offline caching
+  hive: ^2.2.3
+  hive_flutter: ^1.1.0
+
+  # Analytics
+  firebase_core: ^4.1.1
+  firebase_analytics: ^12.0.1
+
+  # Misc
+  crypto: ^3.0.6
+  intl: ^0.20.2
+  uuid: ^4.5.0
+  open_file: ^3.5.10
+  share_plus: ^10.1.4
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^5.0.0        # ← Updated
+
+dependency_overrides:
+  firebase_analytics:
+    path: third_party/firebase_analytics
+
+flutter:
+  uses-material-design: true
+
+  assets:
+    - assets/images/
+    - assets/animations/
+    - assets/fonts/             # ← Important for Urdu font
+
+  fonts:
+    - family: NotoNastaliqUrdu
+      fonts:
+        - asset: assets/fonts/NotoNastaliqUrdu-Regular.ttf
+        - asset: assets/fonts/NotoNastaliqUrdu-Bold.ttf
+          weight: 700
+        - asset: assets/fonts/NotoNastaliqUrdu-Medium.ttf
+          weight: 500

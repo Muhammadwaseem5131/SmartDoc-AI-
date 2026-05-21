@@ -1,0 +1,17 @@
+# Firebase Secrets
+android/app/google-services.json
+ios/Runner/GoogleService-Info.plist
+
+# Flutter
+.dart_tool/
+build/
+.flutter-plugins
+.flutter-plugins-dependencies
+pubspec.lock
+
+# OS
+.DS_Store
+
+# IDE
+.vscode/
+.idea/
